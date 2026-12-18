@@ -4,6 +4,20 @@
 
 [1]: https://pypi.org/project/google-cloud-firestore/#history
 
+## [2.35.0](https://github.com/googleapis/google-cloud-python/compare/google-cloud-firestore-v2.34.3...google-cloud-firestore-v2.35.0) (2026-12-18)
+
+
+### Features
+
+* **firestore:** add AddWindowFields stage, WindowSpec, and Rank ([#19116](https://github.com/googleapis/google-cloud-python/issues/19116)) ([f4be3dc](https://github.com/googleapis/google-cloud-python/commit/f4be3dca588e5fce51a6047e8935b47e94ee8795))
+* **firestore:** add DocumentWindowFrame and WindowBound for pipeline windows ([#19117](https://github.com/googleapis/google-cloud-python/issues/19117)) ([d5145f6](https://github.com/googleapis/google-cloud-python/commit/d5145f6bc5c9ab27357be10258b842169a29766a))
+* **firestore:** add over() window frame on AggregateFunction ([#19148](https://github.com/googleapis/google-cloud-python/issues/19148)) ([2885ace](https://github.com/googleapis/google-cloud-python/commit/2885ace8ee556829038036c020bc16e32e52cbac))
+
+
+### Bug Fixes
+
+* **firestore:** enforce 10 MiB payload byte budget in BulkWriter ([#19432](https://github.com/googleapis/google-cloud-python/issues/19432)) ([a89fd34](https://github.com/googleapis/google-cloud-python/commit/a89fd346bdd43e2992d8ac169737877284383372))
+
 ## [2.34.3](https://github.com/googleapis/google-cloud-python/compare/google-cloud-firestore-v2.34.2...google-cloud-firestore-v2.34.3) (2026-12-10)
 
 
